@@ -32,7 +32,6 @@ const sameer = {
 <div align="center">
 
 ### Languages
-![C++](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=cpp&logoColor=white
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Frameworks & Libraries
