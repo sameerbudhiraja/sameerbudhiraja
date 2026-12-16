@@ -2,7 +2,7 @@
   
 # Hi there, I'm Sameer Budhiraja 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Software+Developer%F0%9F%9A%80)](https://git.io/typing-svg)
+<!-- [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Software+Developer%F0%9F%9A%80)](https://git.io/typing-svg) -->
 
 </div>
 
@@ -22,7 +22,7 @@ const sameer = {
 🔭 Focused on Generative AI systems for intelligent assistants
 🌱 Actively working with LangChain, RAG pipelines, and Model Context Protocol (MCP)
 🤖 Building agentic workflows that connect AI with real-world developer tools
-💬 Ask me about JavaScript, Python, full-stack development, and Gen-AI apps
+💬 Ask me about JavaScript, backend architecture, and Gen-AI apps
 ⚡ Fun fact: I design systems where AI doesn’t just chat — it acts
 
 ---
@@ -32,7 +32,7 @@ const sameer = {
 <div align="center">
 
 ### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=cpp&logoColor=white
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Frameworks & Libraries
